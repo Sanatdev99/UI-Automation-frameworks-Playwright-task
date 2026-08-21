@@ -1,0 +1,16 @@
+{
+  "name": "taf-module3-playwright",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright TypeScript UI Automation Framework - Module 3",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
